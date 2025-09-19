@@ -1,0 +1,5 @@
+services:
+  audio-mangler:
+    build: .
+    volumes:
+      - ./audio:/app/output
